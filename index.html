@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة الطقس Interactive Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>🌤️ لوحة الطقس التفاعلية</h1>
+    </header>
+
+    <main class="dashboard-grid">
+      <!-- شريط البحث والمدن السابقة -->
+      <section class="search-section">
+        <div class="search-box">
+          <input type="text" id="city-input" placeholder="ابحث عن اسم المدينة..." />
+          <button id="search-btn">بحث</button>
+          <button id="geo-btn" title="الطقس في موقعك الحالي">📍 موقعي</button>
+        </div>
+
+        <div id="error-message" class="error-msg hidden"></div>
+
+        <div class="recent-searches">
+          <h3>سجل البحث السريع:</h3>
+          <div id="recent-cities" class="buttons-group"></div>
+        </div>
+      </section>
+
+      <!-- تفاصيل طقس اليوم -->
+      <section class="current-weather-section">
+        <div id="current-weather-card" class="card main-card placeholder-state">
+          <p>ابحث عن مدينة لعرض حالة الطقس الحالية.</p>
+        </div>
+      </section>
+
+      <!-- توقعات الـ 5 أيام القادمة -->
+      <section class="forecast-section">
+        <h2>توقعات الـ 5 أيام القادمة</h2>
+        <div id="forecast-container" class="forecast-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
